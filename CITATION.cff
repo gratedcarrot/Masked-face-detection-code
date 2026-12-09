@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research implementation, please cite the associated conference paper."
+title: "Masked Face Verification Using CNN and Geometric-Iris Fusion"
+type: software
+authors:
+  - family-names: Paode
+    given-names: Aryan
+repository-code: "https://github.com/gratedcarrot/Masked-face-detection-code"
+preferred-citation:
+  type: conference-paper
+  title: "Masked Face Verification Using CNN and Geometric-Iris Fusion Techniques"
+  authors:
+    - family-names: Paode
+      given-names: Aryan
+    - family-names: Sreedharan
+      given-names: Minirani
+  year: 2025
+  doi: "10.1109/ICICML67980.2025.11333472"

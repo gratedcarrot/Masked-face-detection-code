@@ -1,0 +1,10 @@
+# Direct dependencies inferred from the original inference script.
+# Exact historical versions and compatibility have not been established.
+# The original code requires MediaPipe's legacy solutions.face_mesh API.
+opencv-python
+numpy
+mediapipe
+tensorflow
+scipy
+scikit-image
+scikit-learn
